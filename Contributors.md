@@ -2083,3 +2083,4 @@ Merjen Amanmuradova
 - [Kashvi Jindal](https://github.com/Kashvi-jin)
 - [Abhishek Bhattacharjee](https://github.com/MathCsAI)
 - [Kauan Pereira Rocha](https://github.com/kprocha)
+- Kauan Pereira Rocha
