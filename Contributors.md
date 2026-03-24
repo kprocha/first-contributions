@@ -200,6 +200,7 @@ Arman P
 - [jjipper] (https://github.com/jjipper)
 - [Abhay Agnihotri](https://github.com/Abhay-Agnihotri01/)
 - [Yeswa Preetam Reddy](https://github.com/24f3003935)
+- [Kauan_Pereira_Rocha](https://github.com/kprocha)
 - [vencentDebug](https://github.com/vencentDebug/first-contributions)
 - [saumyadhote](https://github.com/saumyadhote)
 - [Jame](https://github.com/PL00T00)
