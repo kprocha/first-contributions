@@ -1517,6 +1517,7 @@ Rongxin Zhang
 - [Ziemniakus17](https://github.com/ziemniakus17)
 - [Zilu Wang](https://github.com/wanzy147)
 - [Ziyu](https://github.com/szyu345)
+- [Kauan Pereira Rocha](https://github.com/kprocha)
 - [DragonFlyersx](https://github.com/DragonFlyersx)
 - [Zoe Reed](https://github.com/zoereedviz)
 - [ZulaikhaAshiq](https://github.com/zulaikhamir)
@@ -2082,5 +2083,4 @@ Merjen Amanmuradova
 - [Karan Paigude](https://github.com/Karan28272827)
 - [Kashvi Jindal](https://github.com/Kashvi-jin)
 - [Abhishek Bhattacharjee](https://github.com/MathCsAI)
-- [Kauan Pereira Rocha](https://github.com/kprocha)
-- Kauan Pereira Rocha
+
